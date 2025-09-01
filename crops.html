@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Crop Care Manager - Crops</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    .crop-category-row {
+      display: flex;
+      justify-content: center;
+      gap: 40px;
+      margin-bottom: 40px;
+      flex-wrap: wrap;
+    }
+
+    .crop-category {
+      flex: 1;
+      min-width: 300px;
+      padding: 20px;
+      border-radius: 20px;
+      background-color: violet;
+      text-align: center;
+    }
+
+    .crop-row {
+      display: flex;
+      gap: 20px;
+      justify-content: center;
+      flex-wrap: wrap;
+    }
+
+    .crop-item {
+      text-align: center;
+    }
+
+    .crop-item img {
+      width: 190px;
+      height: 180px;
+      object-fit: cover;
+      border-radius: 30px;
+    }
+  </style>
+</head>
+<body>
+  <nav>
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="crops.html">Crops</a></li>
+      <li><a href="irrigation.html">Irrigation</a></li>
+      <li><a href="fertilizer.html">Fertilizer</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </nav>
+
+  <h2 style="text-align:center; margin-top: 40px;">Popular Crops</h2>
+  <br>
+
+  <div class="crop-category-row">
+    <div class="crop-category">
+      <h3>Cereals</h3>
+      <br>
+      <div class="crop-row">
+        <div class="crop-item">
+          <img src="images/rice.jpg" alt="Rice">
+          <p>Rice</p>
+        </div>
+        <div class="crop-item">
+          <img src="images/wheat.jpg" alt="Wheat">
+          <p>Wheat</p>
+        </div>
+        <div class="crop-item">
+          <img src="images/maize.jpg" alt="Maize">
+          <p>Maize</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="crop-category">
+      <h3>Pulses</h3>
+      <br>
+      <div class="crop-row">
+        <div class="crop-item">
+          <img src="images/gram.jpg" alt="Gram">
+          <p>Gram</p>
+        </div>
+        <div class="crop-item">
+          <img src="images/tur.jpg" alt="Tur">
+          <p>Tur</p>
+        </div>
+        <div class="crop-item">
+          <img src="images/moong.jpg" alt="Moong">
+          <p>Moong</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="crop-category-row">
+    <div class="crop-category">
+      <h3>Oilseeds</h3>
+      <br>
+      <div class="crop-row">
+        <div class="crop-item">
+          <img src="images/groundnut.jpg" alt="Groundnut">
+          <p>Groundnut</p>
+        </div>
+        <div class="crop-item">
+          <img src="images/rapeseed.jpg" alt="Rapeseed-Mustard">
+          <p>Rapeseed-Mustard</p>
+        </div>
+        <div class="crop-item">
+          <img src="images/soyabeans.jpeg" alt="Soybean">
+          <p>Soybean</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="crop-category">
+      <h3>Commercial Crops</h3>
+      <br>
+      <div class="crop-row">
+        <div class="crop-item">
+          <img src="images/cotton.jpg" alt="Cotton">
+          <p>Cotton</p>
+        </div>
+        <div class="crop-item">
+          <img src="images/sugarcane.jpg" alt="Sugarcane">
+          <p>Sugarcane</p>
+        </div>
+        <div class="crop-item">
+          <img src="images/tobacco.jpg" alt="Tobacco">
+          <p>Tobacco</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <h2 style="text-align:center">Add Crop</h2>
+  <form id="cropForm" style="text-align:center; margin-bottom: 30px;">
+    <input type="text" id="cropName" placeholder="Crop Name" required>
+    <input type="text" id="season" placeholder="Season" required>
+    <input type="date" id="sowingDate" required>
+    <input type="date" id="harvestDate" required>
+    <button type="submit">Add Crop</button>
+  </form>
+
+
+    <div id="cropList" style="text-align:center; margin: 20px;"></div>
+
+
+    <script src="js/script.js"></script>
+</body>
+</html>

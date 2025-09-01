@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Fertilizer Tracker</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <nav>
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="crops.html">Crops</a></li>
+      <li><a href="irrigation.html">Irrigation</a></li>
+      <li><a href="fertilizer.html">Fertilizer</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <body class="fertilizer-page">
+
+
+  
+  <img src="images/fertilizer.jpg" alt="Fertilizer Application" style="width: 50%; display: block; margin: 20px auto;">
+  <h2 style="text-align: center;">Fertilizer Schedule</h2>
+  <br>
+  <ul style="list-style-type: disc; padding-left: 40px;">
+    <li>Fertilizers supply essential nutrients that help plants grow stronger and healthier.</li><br>
+    <li>They improve soil fertility and replenish nutrient deficiencies caused by previous crops.</li><br>
+    <li>Crop Care Manager tracks fertilizer application dates, types, and quantities for better nutrient management.</li><br>
+    <li>Proper fertilization increases crop yields and reduces the risk of plant diseases.</li><br>
+    <li>Using the right type and amount at the right time minimizes environmental impact and boosts sustainability.</li><br>
+  </ul>
+
+  <h3 style="text-align: center;">Fertilizer Entry Form</h3>
+  <form style="width: 80%; margin: 0 auto;">
+    <label>Date:</label><br>
+    <input type="date" name="date"><br><br>
+
+    <label>Field:</label><br>
+    <input type="text" name="field"><br><br>
+
+    <label>Crop:</label><br>
+    <input type="text" name="crop"><br><br>
+
+    <label>Fertilizer Type:</label><br>
+    <input type="text" name="type"><br><br>
+
+    <label>Quantity:</label><br>
+    <input type="text" name="quantity"><br><br>
+
+    <label>Remarks:</label><br>
+    <textarea name="remarks" rows="4" cols="50"></textarea><br><br>
+
+    <button type="submit">Submit</button>
+  </form>
+  <h4 id="success-message" style="text-align: center; color: green; display: none;">Fertilizer form submitted successfully</h4>
+
+</body>
+</html>
